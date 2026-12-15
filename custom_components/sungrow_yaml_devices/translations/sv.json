@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Sungrow YAML Devices","description":"Gruppera befintliga entiteter från modbus_sungrow.yaml efter växelriktare, batteri och elmätare. Ta bort hjälpen före byte av integration."}},"abort":{"single_instance_allowed":"Redan konfigurerad."}}}
